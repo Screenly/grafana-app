@@ -1,6 +1,7 @@
 import './css/style.css'
 
 import {
+  setupSentry,
   setupTheme,
   setupErrorHandling,
   getSettingWithDefault,
@@ -11,6 +12,7 @@ import { getRenderUrl, fetchAndRenderDashboard } from './render'
 
 window.onload = async function () {
   // Setup error handling with panic-overlay
+  setupSentry('grafana-app')
   setupErrorHandling()
 
   // Setup branding colors using the library

@@ -46,3 +46,9 @@ settings:
         help_text: The interval in seconds to refresh the dashboard image
         type: number
       schema_version: 1
+  sentry_dsn:
+    type: secret
+    title: Sentry Client Key
+    optional: true
+    is_global: true
+    help_text: Sentry Client Key from Sentry SDK for error capturing.
